@@ -1,0 +1,136 @@
+google/gemini-2.0-flash-001
+创建新的markdown文件夹路径：public/newlife/()/markdown/
+根据在newlife/newlife/() 的原始HTML文件 01-11  html
+- 创建了chapter.md文件
+
+- 按照指定格式完成了转换：
+
+- HTML的h2标签转为Markdown的h1
+
+- HTML的h5标签转为h2
+
+- 保留了原有的图片:image path , if it local image  the path shulde be /newlife/(folder name) /images/md/(image name)
+
+- 保持了所有段落的完整内容  不要修改里面的文字
+
+
+
+
+创建新的markdown文件夹路径：public/newlife/303/markdown/
+根据在newlife/newlife/new phone/newlife303/phone 的 all HTML文件 but skip index.html.
+working on  other( xxx.html)
+- 创建 对应的chapter.md文件
+md file  start with chapter1.md than chapter2.md
+
+- 按照指定格式完成了转换：
+start at :  <!-- m_editable region-id="editable-static-tag-U2838"
+- HTML的span class="titel"转为Markdown的h1
+sample:   <p id="u1848-2"><span class="titel" id="u1848">他應該興盛…</span></p> to : #他應該興盛…
+
+
+- HTML的sub-header转为h2
+<p id="u2839-2"><span class="sub-header" id="u2839">Natalia Fu</span></p> to ## Natalia Fu<
+- 保留了原有的图片:image path , if it local image  the path shulde be /newlife/(folder name) /images/md/(image name)
+
+- 保持了所有段落的完整内容  不要修改里面的文字
+
+encountering issues with reading the file, process next chapter.
+create the skipfile md file same order number , make the md filer just a placeholder.
+
+
+
+
+轉換方式：
+h2 轉為 #
+h5 轉為 ##
+圖片路徑改為 /newlife/321/images/md/
+保留所有段落和內容，不做修改  :
+
+
+
+
+Task Overview
+Convert original HTML files located in newlife/newlife/3xx/
+into corresponding Markdown (.md) files and
+save them in public/newlife/3xx/markdown/. If a file cannot be processed, create a placeholder Markdown file with the same name to maintain the sequence.
+
+Conversion Rules
+File Mapping:
+
+Convert each HTML file (01xxxx.-1xxxx.html) into a corresponding Markdown file (chapterX.md), where X is the chapter number derived from the filename.
+Markdown Formatting:
+
+Convert <h2> HTML tags to # (Markdown H1).
+Convert <h5> HTML tags to ## (Markdown H2).
+Preserve all paragraph (<p>) content without modification.
+Image Handling:
+
+Maintain original image paths.
+If an image is local, update its path to /newlife/{folder_name}/images/md/{image_name}.
+Error Handling:
+
+If an issue occurs while reading a file, skip processing that chapter.
+Create a placeholder Markdown file with the same name (chapterX.md) to maintain the order. The placeholder file should contain a simple message such as:
+
+
+
+
+----------
+
+Task: Convert HTML files to Markdown format for AI processing.
+
+Objective: To convert a set of HTML files into Markdown files, following specific formatting rules, and handle potential file access issues gracefully.
+
+Input: HTML files located in the newlife/newlife/319/ directory.
+
+Output: Corresponding Markdown files (chapter[number].md) in the public/newlife/319/markdown/ directory.
+
+Conversion Rules:
+
+Heading Conversion:
+Convert HTML <h2> tags to Markdown # (H1) headings.
+Convert HTML <h5> tags to Markdown ## (H2) headings.
+Image Handling:
+Preserve image paths.
+If an image is local (located within newlife/newlife/319/images/), modify the path to /newlife/319/images/md/(image name).
+Content Preservation:
+Maintain the complete content of all paragraphs.
+Do not modify the text within paragraphs.
+File Naming:
+Map HTML files to Markdown files using the following pattern: 01xxxx.html -> chapter1.md, 02xxxx.html -> chapter2.md, and so on.
+Error Handling:
+If a file cannot be read, create a "skipfile" Markdown file with the corresponding chapter number (e.g., chapter2.md) containing only the text "skipfile".
+Steps:
+
+List HTML Files: Obtain a list of all HTML files in the newlife/newlife/319/ directory.
+Iterate Through Files: Process each HTML file in the list.
+Read File Content: Attempt to read the content of the current HTML file.
+Handle Read Errors: If reading fails:
+Create a Markdown file named chapter[number].md in the public/newlife/319/markdown/ directory.
+Write the text "skipfile" into the file.
+Continue to the next file.
+Convert Content: If reading succeeds:
+Convert the HTML content to Markdown according to the conversion rules.
+Write the converted Markdown content to a file named chapter[number].md in the public/newlife/319/markdown/ directory.
+Repeat: Continue processing the remaining HTML files.
+Tools:
+
+list_files: To get a list of HTML files in the directory.
+read_file: To read the content of an HTML file.
+write_to_file: To create and write content to a Markdown file.
+Example:
+
+If newlife/newlife/319/01example.html contains:
+
+<h2>Example Title</h2>
+<H5>Example</H5>
+<p>This is an example paragraph.</p>
+<img src="images/example.jpg" alt="Example Image">
+The resulting public/newlife/319/markdown/chapter1.md should contain:
+
+# Example Title
+## Example
+
+This is an example paragraph.
+
+![Example Image](/newlife/319/images/md/example.jpg)

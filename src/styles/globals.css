@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=LXGW+WenKai+Mono+TC&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-rgb: 255, 255, 255;
+}
+
+@layer base {
+  /* Chinese Typography with fallbacks */
+  .chinese-text {
+    font-family: "LXGW WenKai Mono TC", "PingFang TC", "Microsoft JhengHei",
+      "微軟正黑體", sans-serif;
+  }
+
+  .chinese-h1 {
+    @apply chinese-text text-2xl; /* 700, 24px */
+  }
+
+  .chinese-h3 {
+    @apply chinese-text font-light text-xl; /* 300, 18px */
+  }
+
+  .chinese-body {
+    @apply chinese-text font-normal text-xl; /* 400, 16px */
+  }
+
+  /* List styles */
+  .react-markdown ul {
+    @apply list-disc pl-6;
+  }
+
+  .react-markdown ol {
+    @apply list-decimal pl-6;
+  }
+
+  .react-markdown li {
+    @apply mb-2 mt-2;
+  }
+
+  /* English/Spanish Typography */
+  .latin-header {
+    font-family: "Times New Roman", Times, serif;
+  }
+
+  .latin-body {
+    font-family: Arial, system-ui, sans-serif;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: theme("colors.cream");
+}
+
+section {
+  margin-top: 2rem; /* mt-8 */
+}
